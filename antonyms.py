@@ -60,6 +60,6 @@ if __name__ == "__main__":
     if args.file:
         search(args.file.read_bytes())
     else:
-        request = Request(URL, headers={"User-Agent": "where-silence-falls/1.0"})
+        request = Request(URL, headers={"User-Agent": "morse-code/1.0"})
         with urlopen(request, timeout=60) as response:
             search(response.read(12_000_000))

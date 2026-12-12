@@ -21,8 +21,9 @@ nav a {text-decoration:none;color:inherit}
 a:hover {color:var(--b)}
 p,h1,h2 {margin:0}
 h1,h2 {font-weight:650;line-height:1.25;letter-spacing:.02em;text-wrap:balance}
-h1 {font-size:clamp(33px,4.08vw,54px);margin:10px 0 12px}
-h1 em {font-style:normal;color:var(--b)}
+h1 {font-size:clamp(27px,3.72vw,49px);line-height:1.2}
+h1 em {display:block;font-style:normal;color:var(--b)}
+.scene {margin:19px 0 6px;font-size:18px;color:var(--a)}
 h2 {font-size:clamp(29px,3.4vw,42px);margin:8px 0 13px}
 p {color:var(--dim);max-width:880px}
 button,input,select {font:inherit;color:inherit;background:transparent;cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:8px 14px;line-height:1.55}
@@ -35,7 +36,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible {o
 button.solid {font-weight:650;background:var(--b);border-color:var(--b);color:var(--night)}
 button.solid:hover:enabled,button.solid[aria-pressed=true] {background:#ffdc97;color:var(--night)}
 [hidden] {display:none!important}
-.intro {justify-content:space-between;align-items:flex-end;padding:43px 0 30px}
+.intro {justify-content:space-between;align-items:flex-end;padding:31px 0 22px}
 .intro p {text-wrap:pretty;max-width:730px}
 .intro>div:first-child {min-width:0}
 .dials,#rescue {flex-shrink:0}
@@ -193,7 +194,8 @@ footer {padding:19px 0 33px;border-top:1px solid var(--line);font-size:14px}
  .brand svg {width:29px}
  .wide {display:none}
  .intro {padding:23px 0 17px}
- h1 {font-size:clamp(21px,6.72vw,40px);margin:7px 0}
+ h1 {font-size:clamp(21px,5.42vw,33px)}
+ .scene {margin:14px 0 5px;font-size:16px}
  h2 {font-size:clamp(23px,5.7vw,32px)}
  .kicker {font-size:11px}
  .switches {gap:7px;font-size:13px;margin-bottom:12px}
@@ -246,6 +248,10 @@ footer {padding:19px 0 33px;border-top:1px solid var(--line);font-size:14px}
  .chart {font-size:14px}
  .chart>div {grid-template-columns:44px 1fr 77px;gap:7px}
  footer,.links {font-size:13px}
+}
+@media(max-width:499px){
+ h1 {font-size:clamp(24px,7.7vw,34px)}
+ h1 span {display:block}
 }
 @media(max-width:370px){
  nav {gap:10px;font-size:12px}

@@ -42,7 +42,7 @@ def main():
     if args.file:
         raw = args.file.read_bytes()
     else:
-        request = Request(URL, headers={"User-Agent": "where-silence-falls/1.0"})
+        request = Request(URL, headers={"User-Agent": "morse-code/1.0"})
         with urlopen(request, timeout=40) as response:
             raw = response.read(2_000_000)
     words = dictionary(raw)
